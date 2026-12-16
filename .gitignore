@@ -1,0 +1,30 @@
+# Your real numbers stay on your PC. Never commit them.
+snapshot.json
+snapshot.*.json
+!snapshot.example.json
+*.backup*
+*backup*
+
+# Private media and brand files
+ads/
+logo/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+
+# Keys, tokens, local settings
+.env
+.env.*
+*.key
+*.pem
+config.local.json
+secrets*
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

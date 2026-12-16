@@ -1,0 +1,67 @@
+{
+  "store": "Demo Store",
+  "domain": "your-store.myshopify.com",
+  "updated": "2026-12-01",
+  "source_note": "DEMO DATA. Copy this file to snapshot.json and type in your own numbers from Shopify admin (Analytics and Orders).",
+  "last30": { "sessions": 420, "sales": 189.5, "orders": 6, "conversion_pct": 1.4 },
+  "all_time": { "orders": 18, "sales": 584.6, "last_order": "2026-11-29", "avg_order": 32.48 },
+  "orders": [
+    { "id": "#1025", "date": "2026-11-29", "total": 39.98, "status": "Unfulfilled" },
+    { "id": "#1024", "date": "2026-11-26", "total": 24.99, "status": "Fulfilled" },
+    { "id": "#1023", "date": "2026-11-21", "total": 19.99, "status": "Fulfilled" }
+  ],
+  "inventory": {
+    "Example Product A": 35,
+    "Example Product B": 0
+  },
+  "ad_spend": {
+    "connected": false,
+    "note": "No ad campaign tracked yet. Fill in meta_live below when you run ads."
+  },
+  "fixes": [
+    {
+      "title": "Get traffic first",
+      "why": "Few visits means few sales, whatever else you fix.",
+      "do": "Post one short product video a day on TikTok or Instagram Reels."
+    },
+    {
+      "title": "Fill empty product descriptions",
+      "why": "Short descriptions lose buyers and search traffic.",
+      "do": "Write 3-5 lines per product: material, size, who it is for."
+    }
+  ],
+  "pricing": {
+    "break_even_cost_per_sale": 12.0,
+    "cut_rule_spend_no_purchase": 40
+  },
+  "meta_live": {
+    "updated": "",
+    "campaign": "",
+    "status": "",
+    "budget": "",
+    "note": "No campaign data yet.",
+    "rows": []
+  },
+  "ad_research": {
+    "sources": "Add ads you like from TikTok Creative Center or the Meta Ad Library.",
+    "criteria": "Pick 3 to 5 ads to copy the idea of.",
+    "winners": [
+      {
+        "brand": "Example brand",
+        "running": "Meta Ad Library, running 60+ days",
+        "hook": "\"Stop buying cheap gear that breaks in a month.\"",
+        "offer": "Buy 2, get 1 free",
+        "format": "15 s handheld product video",
+        "pick": true
+      }
+    ],
+    "patterns": [
+      "Product in hand in the first second",
+      "Price or offer on screen",
+      "Under 20 seconds"
+    ],
+    "your_scripts": [
+      { "name": "Video 1: product close-up (10 s)", "script": "Hold the product to camera. Text: the offer. End on the store name." }
+    ]
+  }
+}
